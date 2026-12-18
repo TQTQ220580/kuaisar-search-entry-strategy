@@ -1,0 +1,2 @@
+﻿recommendation_rows,search_result_rows,recommendation_users,search_users,users_in_both_tables,invalid_recommendation_rows,joint_search_flags,related_flag_without_active_search,invalid_search_rows,multiple_click_rows,missing_source_rows,conflicting_session_keys,conflicting_session_keywords,conflicting_category_keys,metadata_rows,metadata_distinct_items,recommendation_start,recommendation_end,search_start,search_end
+7493101,3171231,25877,25877,25877,0,2,0,0,19149,0,0,4,0,4157218,4157218,2023-05-22 14:50:00,2023-05-31 14:49:34,2023-05-22 14:50:07.542,2023-05-31 14:21:25.848

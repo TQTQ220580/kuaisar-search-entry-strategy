@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+KuaiSAR.zip
+kuaisar-*/
+*.duckdb*
+rec_inter.csv
+src_inter.csv
+item_features.csv

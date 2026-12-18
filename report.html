@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>短视频搜推联动 · 搜索入口诊断与试点策略</title><style>
+:root{color-scheme:light;--ink:#182921;--sub:#4c6257;--line:#dce7df;--accent:#176743;--surface:#fff;
+--warm:#f3f6f0;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#edf3ee;line-height:1.65}
+main{max-width:1020px;margin:0 auto;padding:38px 24px 48px}
+header,section{background:var(--surface);border:1px solid var(--line);padding:27px 32px;border-radius:17px;margin-bottom:18px}
+header{background:#153b2d;color:#fff;border-color:#153b2d;padding:35px 34px}
+header p{color:#dcebe0;margin:9px 0 0}.meta{font-size:.83rem;letter-spacing:.045em}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(1.65rem,4vw,2.65rem);line-height:1.24;margin:8px 0 14px}
+h2{font-size:1.36rem;line-height:1.3;margin:0 0 12px}h3{font-size:1.02rem;margin:18px 0 4px}
+p+p{margin-top:9px}a{color:var(--accent);text-underline-offset:3px}sup{line-height:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:19px 0 5px}.metric{padding:13px 14px;
+background:var(--warm);border-radius:11px}.metric strong{display:block;font-size:1.54rem;line-height:1.24;color:var(--accent)}
+.metric span,.note,footer{font-size:.86rem;color:var(--sub)}.note{margin-top:9px}.chart{padding:13px 0 3px}
+.bar-row{display:grid;grid-template-columns:minmax(110px,1fr) 3fr 65px;gap:10px;align-items:center;margin:8px 0}
+.bar-row b{text-align:right;font-variant-numeric:tabular-nums}.track{background:#edf3ed;height:13px;border-radius:7px;overflow:hidden}
+.track i{display:block;height:100%;background:#2f8058;border-radius:7px}.track .baseline{background:#7d9186}
+.table-wrap{overflow:auto;margin:12px 0 4px}table{width:100%;border-collapse:collapse;text-align:left;font-size:.9rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
+th{background:#f1f6f0;font-weight:650}.callout{background:#edf6ed;border-left:4px solid #2f8058;padding:12px 15px;margin:14px 0}
+ul,ol{padding-left:1.35em;margin:6px 0}li+li{margin-top:6px}footer{padding:2px 2px}
+@media(max-width:580px){main{padding:14px 10px}header,section{padding:17px 14px}.grid{gap:5px}
+.metric{padding:8px}.metric strong{font-size:1.12rem}.bar-row{grid-template-columns:minmax(95px,1fr) 2fr 57px;gap:5px}}
+@media print{body{background:#fff}main{max-width:none;padding:0}header,section{break-inside:avoid;border-radius:0}
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}h1{font-size:24pt}}
+</style></head>
+<body><main>
+<header>
+<p class="meta">个人数据项目 · KuaiSAR-small · DuckDB / SQL / Python</p>
+<h1>短视频搜推联动</h1>
+<p>搜索入口诊断与试点策略 · 快手公开日志 · 2023 年 5 月</p>
+</header>
+<section>
+<h2>首个试点选「影视和短剧」</h2>
+<p>这三个品类在前五个完整日入选，在后三个完整日合计占已分类推荐记录的 <strong>18.1%</strong>，
+贡献了 <strong>26.8%</strong> 的主动搜索记录。影视和短剧、音乐、二次元均入选。
+影视和短剧的搜索记录数最多（1,470 条），先在这个品类做试点。</p>
+<div class="grid">
+<div class="metric"><strong>1,066.43 万</strong><span>推荐与搜索结果日志</span></div>
+<div class="metric"><strong>26.76 万</strong><span>聚合后的搜索会话</span></div>
+<div class="metric"><strong>1.66 倍</strong><span>留出期主动搜索率</span></div>
+</div>
+<p class="note">倍数的基准为同期其他已分类内容。这里衡量历史行为差异，入口改动的增量由线上试点回答。</p>
+</section>
+<section>
+<h2>哪些内容更常伴随主动搜索</h2>
+<p>推荐侧以原始推荐记录为分母。用户在推荐场景点击放大镜主动发起搜索时，对应推荐记录计为一次搜索信号。
+全样本共有 31,948 条，占每千条推荐记录 4.26 条。</p>
+<div class="chart" aria-label="按千条推荐记录计算的留出期主动搜索率"><div class='bar-row'><span>入选的 3 个品类</span><div class='track' aria-hidden='true'><i class='selected' style='width:89.3%'></i></div><b>6.02‰</b></div><div class='bar-row'><span>其他已分类内容</span><div class='track' aria-hidden='true'><i class='baseline' style='width:53.9%'></i></div><b>3.63‰</b></div></div>
+<p class="note">两组相差 2.38‰，按用户聚类的近似 95% 区间为
+[2.05‰, 2.72‰]。三个验证日的每日结果如下。</p>
+<div class='table-wrap'><table><thead><tr><th scope='col'>入选内容</th><th scope='col'>验证期推荐记录</th><th scope='col'>主动搜索记录</th><th scope='col'>筛选期</th><th scope='col'>验证期</th></tr></thead><tbody><tr><td>音乐</td><td>77,675</td><td>486</td><td>7.12‰</td><td>6.26‰</td></tr><tr><td>二次元</td><td>121,577</td><td>739</td><td>6.86‰</td><td>6.08‰</td></tr><tr><td>影视和短剧</td><td>248,510</td><td>1,470</td><td>6.25‰</td><td>5.92‰</td></tr></tbody></table></div>
+<div class='table-wrap'><table><thead><tr><th scope='col'>验证日期</th><th scope='col'>入选品类</th><th scope='col'>其他已分类</th></tr></thead><tbody><tr><td>2023-05-28</td><td>6.28‰</td><td>3.89‰</td></tr><tr><td>2023-05-29</td><td>6.05‰</td><td>3.68‰</td></tr><tr><td>2023-05-30</td><td>5.60‰</td><td>3.19‰</td></tr></tbody></table></div>
+<p class="note">5 月 23–27 日从一级品类中筛选。品类至少有 5 万条推荐记录和 100 条主动搜索记录，按千条主动搜索率取前三。
+5 月 28–30 日验证。两端的非完整日仅纳入总体描述。</p>
+</section>
+<section>
+<h2>搜索入口带来怎样的会话</h2>
+<p>按用户和会话 ID 把 3,171,231 条搜索结果记录聚合成 267,608 个会话。
+同一会话只要有任一结果被点击，就记为一次有结果点击的会话。再搜是同一用户发起下一次搜索会话的行为信号。</p>
+<div class="callout"><code>RELATED_FEED_QUERY</code> 的会话结果点击率为 60.8%，5 分钟内再搜率为 39.7%。<code>USER_INPUT</code> 的会话结果点击率为 62.7%，5 分钟内再搜率为 36.7%。<code>SUGGESTION</code> 的会话结果点击率为 66.3%，5 分钟内再搜率为 32.6%。</div>
+<p>推荐流相关词入口已发生的会话里，再搜更常见，结果点击也低于手动输入和搜索建议。
+试点同时看结果点击，避免把新增搜索次数直接当作体验改善。</p>
+<div class='table-wrap'><table><thead><tr><th scope='col'>入口源码</th><th scope='col'>会话数</th><th scope='col'>结果点击率</th><th scope='col'>再搜分母</th><th scope='col'>3 分钟</th><th scope='col'>5 分钟</th><th scope='col'>10 分钟</th><th scope='col'>5 分钟同查询</th></tr></thead><tbody><tr><td>SUGGESTION</td><td>85,609</td><td>66.3%</td><td>83,567</td><td>25.9%</td><td>32.6%</td><td>40.7%</td><td>3.7%</td></tr><tr><td>USER_INPUT</td><td>61,552</td><td>62.7%</td><td>61,370</td><td>29.6%</td><td>36.7%</td><td>44.9%</td><td>5.3%</td></tr><tr><td>HISTORY</td><td>42,144</td><td>57.4%</td><td>37,864</td><td>17.4%</td><td>22.9%</td><td>30.1%</td><td>5.5%</td></tr><tr><td>UNKNOWN_PAGE</td><td>29,748</td><td>90.1%</td><td>29,748</td><td>15.5%</td><td>20.5%</td><td>27.8%</td><td>2.9%</td></tr><tr><td>TRENDING</td><td>23,103</td><td>64.4%</td><td>19,797</td><td>27.5%</td><td>33.9%</td><td>42.1%</td><td>2.3%</td></tr><tr><td>PLACEHOLDER</td><td>12,917</td><td>58.5%</td><td>12,330</td><td>17.7%</td><td>22.8%</td><td>30.0%</td><td>2.2%</td></tr><tr><td>RELATED_FEED_QUERY</td><td>12,535</td><td>60.8%</td><td>10,284</td><td>32.2%</td><td>39.7%</td><td>48.4%</td><td>2.7%</td></tr></tbody></table></div>
+<p class="note">保留数据集入口枚举。再搜排除同一用户同时间戳的歧义会话，并以数据中的最后搜索时间为观察终点，为所有窗口留足 10 分钟。
+同查询指标另排除查询词冲突、缺失或下次会话顺序有歧义的情况。
+未点击可能包含自动播放后离开。再搜可能表示改写、重复查询或继续探索，需结合其他信号解读。</p>
+</section>
+<section>
+<h2>怎么验证入口值得上线</h2>
+<ol>
+<li><strong>范围与动作</strong>　优先对「影视和短剧」试验更易找到的搜索入口，对照组维持现有体验，保持结果页排序一致。
+入口加入独立埋点，记录视频、入口展示、点击、搜索会话和结果点击。</li>
+<li><strong>分流与主指标</strong>　以用户为单位固定 1:1 分组，入组资格由两组共用的推荐场景规则确定。
+按入组用户比较至少发生一次「由目标视频场景发起的搜索，且至少有一条结果点击」的用户占比，任一入口计入。
+同时抽检查询与视频的相关性。</li>
+<li><strong>护栏与判断</strong>　提前锁定推荐人均观看时长、负反馈率的可接受损失，校验样本比例和埋点完整性。
+主指标可信改善且护栏达标后，再逐步扩大。上线前用产品真实基线计算样本量。
+以假设基线 2.0%、目标 2.3%、双侧 α=0.05、80% 功效为例，每组约需 36,694 名合资格用户。</li>
+</ol>
+</section>
+<section>
+<h2>口径与数据边界</h2>
+<ul>
+<li>对账覆盖 7,493,101 条推荐记录、3,171,231 条搜索结果记录。
+搜索会话聚合后可反算回全部结果记录。两侧用户交集为 25,877 人。
+原始数据有 19,149 条结果记录的点击计数大于 1，会话统一以是否有正点击计数衡量。
+4 个查询词冲突的会话保留，用于点击率与再搜率，排除出同查询率。</li>
+<li>推荐分类只用唯一的内容 ID 映射，无品类的 513,943 条记录保留在全量描述，
+留出期比较使用已分类样本。推荐时间记录的是系统分发时刻，同一批可同刻，不按时间戳硬配搜索会话。</li>
+<li>发布方说明相关性标签只在主动搜索时有效。原始数据有 2 条记录同时标记主动搜索和相关，
+另有 0 条仅标记相关。因此品类筛选使用主动搜索标签，相关性留待试点验证。</li>
+<li>样本由观察期内用过推荐和搜索两项服务的用户构成。历史入口表现包含用户选择和入口场景差异。先用结果定试点，等实验量化产品改动。</li>
+</ul>
+</section>
+<footer>来源：Sun 等，CIKM 2023 · <a href="https://kuaisar.github.io/">KuaiSAR-small</a> ·
+<a href="https://kuaisar.github.io/detailed_statistics.html">字段说明</a> ·
+<a href="https://doi.org/10.1145/3583780.3615123">论文</a></footer>
+</main></body></html>

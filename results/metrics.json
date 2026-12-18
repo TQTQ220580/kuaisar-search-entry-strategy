@@ -1,0 +1,939 @@
+{
+  "overall": [
+    {
+      "rec_rows": 7493101,
+      "active_searches": 31948,
+      "related_searches": 2,
+      "unclassified_rows": 513943,
+      "search_sessions": 267608,
+      "clicked_sessions": 176338,
+      "reconciled_search_rows": 3171231,
+      "tied_sessions": 12647
+    }
+  ],
+  "categories": [
+    {
+      "period": "discovery",
+      "category": "影视和短剧",
+      "records": 373701,
+      "active_searches": 2335,
+      "related_searches": 0,
+      "users": 15607,
+      "per_thousand": 6.248310815330973,
+      "shortlisted": true
+    },
+    {
+      "period": "discovery",
+      "category": "搞笑",
+      "records": 304051,
+      "active_searches": 1097,
+      "related_searches": 0,
+      "users": 15514,
+      "per_thousand": 3.607947350937836,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "未分类",
+      "records": 286905,
+      "active_searches": 1196,
+      "related_searches": 1,
+      "users": 15547,
+      "per_thousand": 4.168627245952493,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "游戏",
+      "records": 283683,
+      "active_searches": 1413,
+      "related_searches": 0,
+      "users": 11800,
+      "per_thousand": 4.980911792387983,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "美食",
+      "records": 262198,
+      "active_searches": 974,
+      "related_searches": 0,
+      "users": 15294,
+      "per_thousand": 3.714749921814812,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "随手拍",
+      "records": 248532,
+      "active_searches": 986,
+      "related_searches": 0,
+      "users": 15333,
+      "per_thousand": 3.9672959618882078,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "明星娱乐",
+      "records": 212652,
+      "active_searches": 1165,
+      "related_searches": 0,
+      "users": 14711,
+      "per_thousand": 5.47843424938397,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "生活",
+      "records": 197972,
+      "active_searches": 675,
+      "related_searches": 0,
+      "users": 14755,
+      "per_thousand": 3.4095730709393246,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "二次元",
+      "records": 191413,
+      "active_searches": 1314,
+      "related_searches": 0,
+      "users": 12020,
+      "per_thousand": 6.864737504767179,
+      "shortlisted": true
+    },
+    {
+      "period": "discovery",
+      "category": "亲子",
+      "records": 153820,
+      "active_searches": 552,
+      "related_searches": 0,
+      "users": 12751,
+      "per_thousand": 3.588610063710831,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "情感",
+      "records": 139452,
+      "active_searches": 625,
+      "related_searches": 0,
+      "users": 12767,
+      "per_thousand": 4.481828873017239,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "音乐",
+      "records": 125362,
+      "active_searches": 893,
+      "related_searches": 0,
+      "users": 11269,
+      "per_thousand": 7.123370718399515,
+      "shortlisted": true
+    },
+    {
+      "period": "discovery",
+      "category": "资讯",
+      "records": 124680,
+      "active_searches": 515,
+      "related_searches": 0,
+      "users": 8508,
+      "per_thousand": 4.130574270131537,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "运动",
+      "records": 114209,
+      "active_searches": 360,
+      "related_searches": 0,
+      "users": 11902,
+      "per_thousand": 3.1521158577695276,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "穿搭",
+      "records": 113655,
+      "active_searches": 280,
+      "related_searches": 0,
+      "users": 12194,
+      "per_thousand": 2.463595970260877,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "三农",
+      "records": 101615,
+      "active_searches": 283,
+      "related_searches": 0,
+      "users": 9727,
+      "per_thousand": 2.785021896373567,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "才艺",
+      "records": 93551,
+      "active_searches": 367,
+      "related_searches": 0,
+      "users": 11439,
+      "per_thousand": 3.9229938749986637,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "动物",
+      "records": 90282,
+      "active_searches": 304,
+      "related_searches": 0,
+      "users": 10731,
+      "per_thousand": 3.3672271327617906,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "颜值",
+      "records": 82716,
+      "active_searches": 417,
+      "related_searches": 0,
+      "users": 9525,
+      "per_thousand": 5.04134629334107,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "汽车",
+      "records": 77319,
+      "active_searches": 291,
+      "related_searches": 0,
+      "users": 9181,
+      "per_thousand": 3.7636286035773874,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "舞蹈",
+      "records": 71026,
+      "active_searches": 383,
+      "related_searches": 0,
+      "users": 9727,
+      "per_thousand": 5.392391518598823,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "美妆",
+      "records": 67839,
+      "active_searches": 189,
+      "related_searches": 0,
+      "users": 10838,
+      "per_thousand": 2.7860080484676955,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "健康",
+      "records": 57615,
+      "active_searches": 182,
+      "related_searches": 0,
+      "users": 9149,
+      "per_thousand": 3.1588995921201075,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "房产家居",
+      "records": 48531,
+      "active_searches": 122,
+      "related_searches": 0,
+      "users": 8931,
+      "per_thousand": 2.5138571222517565,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "读书",
+      "records": 45853,
+      "active_searches": 300,
+      "related_searches": 1,
+      "users": 7612,
+      "per_thousand": 6.542647155038929,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "旅游",
+      "records": 35942,
+      "active_searches": 127,
+      "related_searches": 0,
+      "users": 8365,
+      "per_thousand": 3.5334705915085416,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "摄影",
+      "records": 32144,
+      "active_searches": 124,
+      "related_searches": 0,
+      "users": 7794,
+      "per_thousand": 3.857640617222499,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "高新数码",
+      "records": 30005,
+      "active_searches": 105,
+      "related_searches": 0,
+      "users": 7327,
+      "per_thousand": 3.499416763872688,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "教育",
+      "records": 29395,
+      "active_searches": 87,
+      "related_searches": 0,
+      "users": 7431,
+      "per_thousand": 2.9596870216023135,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "星座命理",
+      "records": 22312,
+      "active_searches": 79,
+      "related_searches": 0,
+      "users": 5830,
+      "per_thousand": 3.5406955898171386,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "军事",
+      "records": 17170,
+      "active_searches": 59,
+      "related_searches": 0,
+      "users": 3315,
+      "per_thousand": 3.4362259755387305,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "财经",
+      "records": 16490,
+      "active_searches": 58,
+      "related_searches": 0,
+      "users": 4420,
+      "per_thousand": 3.51728320194057,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "法律",
+      "records": 15515,
+      "active_searches": 50,
+      "related_searches": 0,
+      "users": 4789,
+      "per_thousand": 3.222687721559781,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "奇人异象",
+      "records": 15333,
+      "active_searches": 59,
+      "related_searches": 0,
+      "users": 5744,
+      "per_thousand": 3.8479097371681994,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "历史",
+      "records": 14390,
+      "active_searches": 49,
+      "related_searches": 0,
+      "users": 3892,
+      "per_thousand": 3.4051424600416955,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "科学",
+      "records": 10522,
+      "active_searches": 38,
+      "related_searches": 0,
+      "users": 3935,
+      "per_thousand": 3.611480707089907,
+      "shortlisted": false
+    },
+    {
+      "period": "discovery",
+      "category": "宗教",
+      "records": 9724,
+      "active_searches": 40,
+      "related_searches": 0,
+      "users": 3303,
+      "per_thousand": 4.113533525298231,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "影视和短剧",
+      "records": 248510,
+      "active_searches": 1470,
+      "related_searches": 0,
+      "users": 14751,
+      "per_thousand": 5.915254919319142,
+      "shortlisted": true
+    },
+    {
+      "period": "holdout",
+      "category": "搞笑",
+      "records": 205655,
+      "active_searches": 634,
+      "related_searches": 0,
+      "users": 14607,
+      "per_thousand": 3.0828328997593055,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "游戏",
+      "records": 187944,
+      "active_searches": 938,
+      "related_searches": 0,
+      "users": 11221,
+      "per_thousand": 4.99084833780275,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "未分类",
+      "records": 175639,
+      "active_searches": 604,
+      "related_searches": 0,
+      "users": 14384,
+      "per_thousand": 3.438871776769396,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "美食",
+      "records": 171105,
+      "active_searches": 587,
+      "related_searches": 0,
+      "users": 14395,
+      "per_thousand": 3.4306420034481753,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "随手拍",
+      "records": 164283,
+      "active_searches": 683,
+      "related_searches": 0,
+      "users": 14435,
+      "per_thousand": 4.157459992817273,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "明星娱乐",
+      "records": 139866,
+      "active_searches": 664,
+      "related_searches": 0,
+      "users": 13691,
+      "per_thousand": 4.747401083894585,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "二次元",
+      "records": 121577,
+      "active_searches": 739,
+      "related_searches": 0,
+      "users": 10891,
+      "per_thousand": 6.0784523388469855,
+      "shortlisted": true
+    },
+    {
+      "period": "holdout",
+      "category": "生活",
+      "records": 116609,
+      "active_searches": 399,
+      "related_searches": 0,
+      "users": 13104,
+      "per_thousand": 3.4216912931248875,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "亲子",
+      "records": 99598,
+      "active_searches": 323,
+      "related_searches": 0,
+      "users": 11828,
+      "per_thousand": 3.2430370087752767,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "情感",
+      "records": 89435,
+      "active_searches": 359,
+      "related_searches": 0,
+      "users": 11800,
+      "per_thousand": 4.014088444121429,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "运动",
+      "records": 78184,
+      "active_searches": 231,
+      "related_searches": 0,
+      "users": 10929,
+      "per_thousand": 2.9545687097104265,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "音乐",
+      "records": 77675,
+      "active_searches": 486,
+      "related_searches": 0,
+      "users": 10242,
+      "per_thousand": 6.256839394914708,
+      "shortlisted": true
+    },
+    {
+      "period": "holdout",
+      "category": "穿搭",
+      "records": 70610,
+      "active_searches": 165,
+      "related_searches": 0,
+      "users": 10585,
+      "per_thousand": 2.3367794929896615,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "资讯",
+      "records": 69011,
+      "active_searches": 234,
+      "related_searches": 0,
+      "users": 6879,
+      "per_thousand": 3.390763791279651,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "三农",
+      "records": 64456,
+      "active_searches": 164,
+      "related_searches": 0,
+      "users": 8546,
+      "per_thousand": 2.544371354102023,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "才艺",
+      "records": 60427,
+      "active_searches": 215,
+      "related_searches": 0,
+      "users": 10566,
+      "per_thousand": 3.5580121468879806,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "动物",
+      "records": 57650,
+      "active_searches": 162,
+      "related_searches": 0,
+      "users": 9490,
+      "per_thousand": 2.8100607111882048,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "颜值",
+      "records": 52430,
+      "active_searches": 244,
+      "related_searches": 0,
+      "users": 9073,
+      "per_thousand": 4.653824146481022,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "汽车",
+      "records": 48938,
+      "active_searches": 168,
+      "related_searches": 0,
+      "users": 7878,
+      "per_thousand": 3.4329151170869263,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "美妆",
+      "records": 44915,
+      "active_searches": 136,
+      "related_searches": 0,
+      "users": 9583,
+      "per_thousand": 3.027941667594345,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "舞蹈",
+      "records": 42308,
+      "active_searches": 196,
+      "related_searches": 0,
+      "users": 8556,
+      "per_thousand": 4.632693580410324,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "健康",
+      "records": 35705,
+      "active_searches": 104,
+      "related_searches": 0,
+      "users": 8015,
+      "per_thousand": 2.9127573169023946,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "房产家居",
+      "records": 34199,
+      "active_searches": 76,
+      "related_searches": 0,
+      "users": 7879,
+      "per_thousand": 2.222287201380157,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "读书",
+      "records": 32098,
+      "active_searches": 174,
+      "related_searches": 0,
+      "users": 6710,
+      "per_thousand": 5.420898498348807,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "旅游",
+      "records": 21418,
+      "active_searches": 67,
+      "related_searches": 0,
+      "users": 6626,
+      "per_thousand": 3.1282099168923336,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "教育",
+      "records": 21097,
+      "active_searches": 51,
+      "related_searches": 0,
+      "users": 6547,
+      "per_thousand": 2.4174053182917,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "摄影",
+      "records": 19054,
+      "active_searches": 73,
+      "related_searches": 0,
+      "users": 5961,
+      "per_thousand": 3.8312165424582765,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "高新数码",
+      "records": 16826,
+      "active_searches": 66,
+      "related_searches": 0,
+      "users": 5226,
+      "per_thousand": 3.9225008914774753,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "星座命理",
+      "records": 16394,
+      "active_searches": 43,
+      "related_searches": 0,
+      "users": 5365,
+      "per_thousand": 2.622910821032085,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "军事",
+      "records": 11975,
+      "active_searches": 45,
+      "related_searches": 0,
+      "users": 3224,
+      "per_thousand": 3.757828810020877,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "法律",
+      "records": 9792,
+      "active_searches": 20,
+      "related_searches": 0,
+      "users": 3670,
+      "per_thousand": 2.042483660130719,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "财经",
+      "records": 9056,
+      "active_searches": 31,
+      "related_searches": 0,
+      "users": 2778,
+      "per_thousand": 3.4231448763250882,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "奇人异象",
+      "records": 8645,
+      "active_searches": 30,
+      "related_searches": 0,
+      "users": 4132,
+      "per_thousand": 3.470213996529786,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "历史",
+      "records": 8532,
+      "active_searches": 28,
+      "related_searches": 0,
+      "users": 2684,
+      "per_thousand": 3.2817627754336613,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "科学",
+      "records": 6525,
+      "active_searches": 19,
+      "related_searches": 0,
+      "users": 3239,
+      "per_thousand": 2.9118773946360155,
+      "shortlisted": false
+    },
+    {
+      "period": "holdout",
+      "category": "宗教",
+      "records": 6072,
+      "active_searches": 16,
+      "related_searches": 0,
+      "users": 3054,
+      "per_thousand": 2.635046113306983,
+      "shortlisted": false
+    }
+  ],
+  "holdout": [
+    {
+      "cohort": "other_classified",
+      "records": 2020812,
+      "active_searches": 7345,
+      "per_thousand": 3.634677545461923
+    },
+    {
+      "cohort": "shortlist",
+      "records": 447762,
+      "active_searches": 2695,
+      "per_thousand": 6.018822499452835
+    },
+    {
+      "cohort": "unclassified",
+      "records": 175639,
+      "active_searches": 604,
+      "per_thousand": 3.438871776769396
+    }
+  ],
+  "holdout_by_date": [
+    {
+      "day": "2023-05-28",
+      "cohort": "other_classified",
+      "records": 892232,
+      "active_searches": 3471,
+      "per_thousand": 3.890243793094173
+    },
+    {
+      "day": "2023-05-28",
+      "cohort": "shortlist",
+      "records": 194168,
+      "active_searches": 1220,
+      "per_thousand": 6.283218656009229
+    },
+    {
+      "day": "2023-05-29",
+      "cohort": "other_classified",
+      "records": 556024,
+      "active_searches": 2048,
+      "per_thousand": 3.683294246291527
+    },
+    {
+      "day": "2023-05-29",
+      "cohort": "shortlist",
+      "records": 122529,
+      "active_searches": 741,
+      "per_thousand": 6.047547927429425
+    },
+    {
+      "day": "2023-05-30",
+      "cohort": "other_classified",
+      "records": 572556,
+      "active_searches": 1826,
+      "per_thousand": 3.1892076932212743
+    },
+    {
+      "day": "2023-05-30",
+      "cohort": "shortlist",
+      "records": 131065,
+      "active_searches": 734,
+      "per_thousand": 5.600274672872239
+    }
+  ],
+  "holdout_uncertainty": [
+    {
+      "difference_per_thousand": 2.3841449539909108,
+      "standard_error": 0.17164363738978272,
+      "users": 18345,
+      "low_95": 2.0477234247069367,
+      "high_95": 2.720566483274885
+    }
+  ],
+  "sources": [
+    {
+      "source": "SUGGESTION",
+      "sessions": 85609,
+      "users": 19575,
+      "clicked_sessions": 56722,
+      "click_rate": 0.6625705241271361,
+      "repeat_denominator": 83567,
+      "repeat_3m": 0.25872653080761543,
+      "repeat_5m": 0.32631301829669607,
+      "repeat_10m": 0.40664377086649034,
+      "same_query_5m": 0.03708161324876334
+    },
+    {
+      "source": "USER_INPUT",
+      "sessions": 61552,
+      "users": 16174,
+      "clicked_sessions": 38588,
+      "click_rate": 0.6269170782427866,
+      "repeat_denominator": 61370,
+      "repeat_3m": 0.2964640703927,
+      "repeat_5m": 0.3671337787192439,
+      "repeat_10m": 0.44888381945576017,
+      "same_query_5m": 0.052968396179974404
+    },
+    {
+      "source": "HISTORY",
+      "sessions": 42144,
+      "users": 12113,
+      "clicked_sessions": 24178,
+      "click_rate": 0.573699696279423,
+      "repeat_denominator": 37864,
+      "repeat_3m": 0.17414958799915486,
+      "repeat_5m": 0.228871751531798,
+      "repeat_10m": 0.3005757447707585,
+      "same_query_5m": 0.05540798980025499
+    },
+    {
+      "source": "UNKNOWN_PAGE",
+      "sessions": 29748,
+      "users": 8868,
+      "clicked_sessions": 26794,
+      "click_rate": 0.9006992066693559,
+      "repeat_denominator": 29748,
+      "repeat_3m": 0.154632244184483,
+      "repeat_5m": 0.20512303348124244,
+      "repeat_10m": 0.277699341132177,
+      "same_query_5m": 0.029237202401025158
+    },
+    {
+      "source": "TRENDING",
+      "sessions": 23103,
+      "users": 8332,
+      "clicked_sessions": 14888,
+      "click_rate": 0.6444184737912825,
+      "repeat_denominator": 19797,
+      "repeat_3m": 0.2747385967570844,
+      "repeat_5m": 0.3391928069909582,
+      "repeat_10m": 0.4209728746779815,
+      "same_query_5m": 0.02308676734067059
+    },
+    {
+      "source": "PLACEHOLDER",
+      "sessions": 12917,
+      "users": 5185,
+      "clicked_sessions": 7551,
+      "click_rate": 0.5845784624912905,
+      "repeat_denominator": 12330,
+      "repeat_3m": 0.17656123276561234,
+      "repeat_5m": 0.2275750202757502,
+      "repeat_10m": 0.2997566909975669,
+      "same_query_5m": 0.022390490148184335
+    },
+    {
+      "source": "RELATED_FEED_QUERY",
+      "sessions": 12535,
+      "users": 5729,
+      "clicked_sessions": 7617,
+      "click_rate": 0.6076585560430794,
+      "repeat_denominator": 10284,
+      "repeat_3m": 0.3219564371839751,
+      "repeat_5m": 0.396538311940879,
+      "repeat_10m": 0.48444185141968105,
+      "same_query_5m": 0.027340267459138187
+    }
+  ],
+  "audit": [
+    {
+      "recommendation_rows": 7493101,
+      "search_result_rows": 3171231,
+      "recommendation_users": 25877,
+      "search_users": 25877,
+      "users_in_both_tables": 25877,
+      "invalid_recommendation_rows": 0,
+      "joint_search_flags": 2,
+      "related_flag_without_active_search": 0,
+      "invalid_search_rows": 0,
+      "multiple_click_rows": 19149,
+      "missing_source_rows": 0,
+      "conflicting_session_keys": 0,
+      "conflicting_session_keywords": 4,
+      "conflicting_category_keys": 0,
+      "metadata_rows": 4157218,
+      "metadata_distinct_items": 4157218,
+      "recommendation_start": "2023-05-22 14:50:00",
+      "recommendation_end": "2023-05-31 14:49:34",
+      "search_start": "2023-05-22 14:50:07.542",
+      "search_end": "2023-05-31 14:21:25.848"
+    }
+  ]
+}
